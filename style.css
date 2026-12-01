@@ -1,0 +1,93 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(
+    to bottom,
+    darkcyan 0%,
+    darkcyan 50%,
+    lightgray 50%,
+    lightgray 100%
+  );
+}
+
+h1 {
+  color: white;
+  padding-top: 16px;
+  margin-top: 0;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.card {
+  flex: 1 1 320px;
+  background-color: whitesmoke;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 6px 10px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  background-color: white;
+}
+
+.input-group:focus-within {
+  border-color: darkcyan;
+}
+
+.input-group input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.custom {
+  display: block;
+  width: 100%;
+  padding: 6px 10px;
+  margin: 10px 0 12px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  background-color: white;
+}
+
+.custom:focus {
+  border-color: darkcyan;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.last-button {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
